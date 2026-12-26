@@ -1,0 +1,21 @@
+{
+  "repos": 11,
+  "followers": 7,
+  "created": "2021-01-26",
+  "stars": 1,
+  "languages": [
+    "TypeScript",
+    "Python",
+    "C++"
+  ],
+  "last_push": {
+    "repo": "casa-guestbook",
+    "date": "2026-12-25"
+  },
+  "commits": 350,
+  "macos": {
+    "version": "27.4",
+    "stage": "beta",
+    "build": "26D5036g"
+  }
+}
